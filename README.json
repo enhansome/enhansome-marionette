@@ -15,7 +15,7 @@
             "id": 2965621,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T12:22:20Z",
+            "last_commit": "2026-11-29T17:24:20Z",
             "open_issues": 2,
             "owner": "marionettejs",
             "repo": "marionette",
@@ -126,7 +126,7 @@
             "open_issues": 86,
             "owner": "tastejs",
             "repo": "todomvc",
-            "stars": 28977,
+            "stars": 28976,
             "topics": []
           },
           "first_seen": "2026-08-28T20:57:16.149Z"
@@ -561,7 +561,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:39:32.501Z",
+    "last_updated": "2026-11-29T17:59:02.281Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of resources for marionette.js",
